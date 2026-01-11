@@ -1,0 +1,16 @@
+[
+  {
+    "id": 10,
+    "inscription_id": 5,
+    "date_examen": "2024-01-10",
+    "score": 20.0,
+    "commentaire": null
+  },
+  {
+    "id": 11,
+    "inscription_id": 6,
+    "date_examen": "2024-01-10",
+    "score": 16.14,
+    "commentaire": null
+  }
+]
